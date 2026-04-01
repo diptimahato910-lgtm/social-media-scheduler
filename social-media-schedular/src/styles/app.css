@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+label {
+  margin-top: 12px;
+  display: block;
+  font-weight: bold;
+}
+
+textarea,
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* PLATFORMS */
+.platforms {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.platform {
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.twitter { background: #1da1f2; }
+.facebook { background: #1877f2; }
+.instagram { background: #e1306c; }
+.linkedin { background: #0a66c2; }
+
+/* BUTTON */
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  cursor: pointer;
+}
+
+/* POSTS */
+.post-card {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+}
+
+.post-image,
+.image-preview {
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.empty-text {
+  margin-top: 10px;
+  color: gray;
+}
+/* ACTIVE PLATFORM BUTTON */
+.platform.active {
+  outline: 3px solid white;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
